@@ -1,0 +1,298 @@
+$date
+	Tue Mar 17 14:03:10 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_core $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$scope module uut $end
+$var wire 1 ! clk $end
+$var wire 1 " reset $end
+$var wire 1 # zero $end
+$var wire 32 $ wd [31:0] $end
+$var wire 1 % reg_write $end
+$var wire 32 & rd2 [31:0] $end
+$var wire 32 ' rd1 [31:0] $end
+$var wire 32 ( pc_target [31:0] $end
+$var wire 32 ) pc_plus_4 [31:0] $end
+$var wire 32 * pc_next [31:0] $end
+$var wire 32 + pc_current [31:0] $end
+$var wire 1 , mem_write $end
+$var wire 1 - mem_to_reg $end
+$var wire 32 . mem_read_data [31:0] $end
+$var wire 32 / instruction [31:0] $end
+$var wire 32 0 imm [31:0] $end
+$var wire 1 1 branch $end
+$var wire 1 2 alu_src $end
+$var wire 32 3 alu_result [31:0] $end
+$var wire 4 4 alu_control [3:0] $end
+$var wire 32 5 alu_b [31:0] $end
+$scope module u_alu $end
+$var wire 32 6 b [31:0] $end
+$var wire 1 # zero $end
+$var wire 4 7 alu_control [3:0] $end
+$var wire 32 8 a [31:0] $end
+$var reg 32 9 result [31:0] $end
+$upscope $end
+$scope module u_control $end
+$var wire 3 : funct3 [2:0] $end
+$var wire 1 ; funct7_5 $end
+$var wire 7 < opcode [6:0] $end
+$var reg 4 = alu_control [3:0] $end
+$var reg 1 2 alu_src $end
+$var reg 1 1 branch $end
+$var reg 1 - mem_to_reg $end
+$var reg 1 , mem_write $end
+$var reg 1 % reg_write $end
+$upscope $end
+$scope module u_dmem $end
+$var wire 32 > address [31:0] $end
+$var wire 1 ! clk $end
+$var wire 32 ? rd [31:0] $end
+$var wire 1 , we $end
+$var wire 32 @ wd [31:0] $end
+$upscope $end
+$scope module u_imem $end
+$var wire 32 A instruction [31:0] $end
+$var wire 32 B address [31:0] $end
+$upscope $end
+$scope module u_immgen $end
+$var wire 32 C instruction [31:0] $end
+$var wire 7 D opcode [6:0] $end
+$var reg 32 E imm [31:0] $end
+$upscope $end
+$scope module u_pc $end
+$var wire 1 ! clk $end
+$var wire 32 F pc_in [31:0] $end
+$var wire 1 " reset $end
+$var reg 32 G pc_out [31:0] $end
+$upscope $end
+$scope module u_regfile $end
+$var wire 1 ! clk $end
+$var wire 5 H rd [4:0] $end
+$var wire 5 I rs1 [4:0] $end
+$var wire 5 J rs2 [4:0] $end
+$var wire 32 K wd [31:0] $end
+$var wire 1 % we $end
+$var wire 32 L rd2 [31:0] $end
+$var wire 32 M rd1 [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 M
+bx L
+b1010 K
+b1010 J
+b0 I
+b1 H
+b0 G
+b100 F
+b1010 E
+b10011 D
+b101000000000000010010011 C
+b0 B
+b101000000000000010010011 A
+bx @
+bx ?
+b1010 >
+b10 =
+b10011 <
+0;
+b0 :
+b1010 9
+b0 8
+b10 7
+b1010 6
+b1010 5
+b10 4
+b1010 3
+12
+01
+b1010 0
+b101000000000000010010011 /
+bx .
+0-
+0,
+b0 +
+b100 *
+b100 )
+b1010 (
+b0 '
+bx &
+1%
+b1010 $
+0#
+1"
+0!
+$end
+#5
+1!
+#10
+0!
+0"
+#15
+b10100 $
+b10100 K
+b10100 3
+b10100 9
+b10100 >
+b10100 5
+b10100 6
+b10100 0
+b10100 E
+b10 H
+b10100 J
+b1010000000000000100010011 /
+b1010000000000000100010011 A
+b1010000000000000100010011 C
+b1000 *
+b1000 F
+b11000 (
+b1000 )
+b100 +
+b100 B
+b100 G
+1!
+#20
+0!
+#25
+b11110 $
+b11110 K
+b11110 3
+b11110 9
+b11110 >
+b10100 &
+b10100 @
+b10100 L
+b1010 '
+b1010 8
+b1010 M
+b10 4
+b10 7
+b10 =
+1%
+02
+b0 0
+b0 E
+b110011 D
+b11 H
+b10 J
+b1 I
+b110011 <
+b1000001000000110110011 /
+b1000001000000110110011 A
+b1000001000000110110011 C
+b1100 *
+b1100 F
+b1000 (
+b1100 )
+b1000 +
+b1000 B
+b1000 G
+1!
+#30
+0!
+#35
+1#
+b0 $
+b0 K
+b0 5
+b0 6
+b0 3
+b0 9
+b0 >
+b11110 &
+b11110 @
+b11110 L
+b0 '
+b0 8
+b0 M
+1,
+12
+b10 4
+b10 7
+b10 =
+0%
+b100011 D
+b0 H
+b11 J
+b0 I
+b10 :
+b100011 <
+b1100000010000000100011 /
+b1100000010000000100011 A
+b1100000010000000100011 C
+b10000 *
+b10000 F
+b1100 (
+b10000 )
+b1100 +
+b1100 B
+b1100 G
+1!
+#40
+0!
+#45
+bx $
+bx K
+x#
+bx 3
+bx 9
+bx >
+bx 5
+bx 6
+bx &
+bx @
+bx L
+bx '
+bx 8
+bx M
+b0 4
+b0 7
+b0 =
+02
+0,
+bx D
+bx H
+bx J
+bx I
+x;
+bx :
+bx <
+bx /
+bx A
+bx C
+b10100 *
+b10100 F
+bx .
+bx ?
+b10000 (
+b10100 )
+b10000 +
+b10000 B
+b10000 G
+1!
+#50
+0!
+#55
+b11000 *
+b11000 F
+b10100 (
+b11000 )
+b10100 +
+b10100 B
+b10100 G
+1!
+#60
+0!
